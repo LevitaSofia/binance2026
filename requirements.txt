@@ -1,0 +1,42 @@
+# ========================================
+# SANDRA QUANTUM PRO V2 - DEPENDÊNCIAS
+# ========================================
+
+# Flask (servidor web)
+flask==3.0.0
+werkzeug==3.0.1
+
+# Exchange
+ccxt==4.2.25
+
+# OpenAI GPT-4o
+openai==1.10.0
+
+# Configuração
+python-dotenv==1.0.0
+
+# HTTP requests
+requests==2.31.0
+
+# Análise de dados
+numpy==1.26.3
+pandas==2.1.4
+
+# Indicadores técnicos (opcional, mas recomendado)
+ta==0.11.0
+talib-binary==0.4.28
+
+# Telegram
+python-telegram-bot==20.7
+
+# Validação de sinais (novos módulos)
+aiohttp==3.9.1
+
+# Logs coloridos (opcional)
+colorlog==6.8.0
+
+# Timezone
+pytz==2023.3
+
+# JSON
+simplejson==3.19.2

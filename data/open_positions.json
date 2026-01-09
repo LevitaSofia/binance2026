@@ -1,0 +1,72 @@
+{
+  "BNB/USDT:USDT": {
+    "order_id": "sync_BNB/USDT:USDT",
+    "side": "LONG",
+    "entry_price": 890.05,
+    "amount": 0.1,
+    "stop_price": null,
+    "tp_price": null,
+    "opened_at": "2026-01-08T17:36:54.286255",
+    "status": "OPEN"
+  },
+  "DOGE/USDT:USDT": {
+    "order_id": "sync_DOGE/USDT:USDT",
+    "side": "LONG",
+    "entry_price": 0.1421566666666,
+    "amount": 1053.0,
+    "stop_price": null,
+    "tp_price": null,
+    "opened_at": "2026-01-08T17:36:54.287686",
+    "status": "OPEN"
+  },
+  "NEAR/USDT:USDT": {
+    "order_id": "sync_NEAR/USDT:USDT",
+    "side": "LONG",
+    "entry_price": 1.700333333333,
+    "amount": 87.0,
+    "stop_price": null,
+    "tp_price": null,
+    "opened_at": "2026-01-08T17:36:54.289060",
+    "status": "OPEN"
+  },
+  "ETH/USDT:USDT": {
+    "order_id": "8389766071205044526",
+    "side": "LONG",
+    "entry_price": 3131.0,
+    "amount": 0.015,
+    "stop_price": 3070.5555999999997,
+    "tp_price": 3227.2165999999997,
+    "opened_at": "2026-01-08T17:52:24.918905",
+    "status": "OPEN"
+  },
+  "SOL/USDT:USDT": {
+    "order_id": "188210318343",
+    "side": "LONG",
+    "entry_price": 138.79,
+    "amount": 0.32,
+    "stop_price": 136.024,
+    "tp_price": 142.96400000000003,
+    "opened_at": "2026-01-08T23:00:20.511304",
+    "status": "OPEN"
+  },
+  "XRP/USDT:USDT": {
+    "order_id": "136792204613",
+    "side": "LONG",
+    "entry_price": 2.1337,
+    "amount": 21.0,
+    "stop_price": 2.0911239999999998,
+    "tp_price": 2.197814,
+    "opened_at": "2026-01-09T04:00:45.519299",
+    "status": "OPEN"
+  },
+  "WIF/USDT:USDT": {
+    "order_id": "22515588717",
+    "side": "LONG",
+    "entry_price": 0.3851,
+    "amount": 32.2,
+    "stop_price": 0.377496,
+    "tp_price": 0.396756,
+    "opened_at": "2026-01-09T13:41:03.701645",
+    "status": "OPEN"
+  }
+}
